@@ -1,6 +1,6 @@
 {
     "directory": "https://raw.githubusercontent.com/the-commons-project/vci-directory/main/vci-issuers.json",
-    "time": "2026-12-08T23:20:49Z",
+    "time": "2026-12-10T02:40:58Z",
     "issuerInfo": [
         {
             "issuer": {
@@ -5381,8 +5381,8 @@
             "tlsDetails": {
                 "version": "TLSv1.3",
                 "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
+                "authAlg": "ecdsa_secp256r1_sha256",
+                "pubKeySize": "256",
                 "compression": "NONE"
             },
             "crls": [],
@@ -5395,17 +5395,7 @@
                 "name": "UNC Health Care System",
                 "website": "https://myuncchart.org/MyChart"
             },
-            "keys": [
-                {
-                    "x": "LL_Cb4S4WkNk_FOXvWB8IGVhhvLTUghrhT7l_Kbgas8",
-                    "y": "OuSDlCIl7FFgrTDmOeMlYLVYssMNo_2P4kIg_muFPXE",
-                    "kid": "q59IjbeGtaRpuHvdRuU9UxpNvzpQHCLcRXVD7rM563I",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.3",
                 "cipher": "TLS_AES_256_GCM_SHA384",
@@ -5414,7 +5404,9 @@
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -7285,17 +7277,27 @@
                 "name": "Corewell Health",
                 "website": "https://mychart.corewellhealth.org/MyChart"
             },
-            "keys": [],
+            "keys": [
+                {
+                    "x": "iaTqSHcKw4bEMMHQ-UsGpBGYtUWblmu317BeLb01rKc",
+                    "y": "tMJSsoDOJu-geTA38aWARqlK5eA4m3UYFXP2zIF7U8M",
+                    "kid": "hOS6LGMSk4BDXFirAHIebJQ_OhJdXF2bSKzry3B3MYk",
+                    "use": "sig",
+                    "kty": "EC",
+                    "alg": "ES256",
+                    "crv": "P-256"
+                }
+            ],
             "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_CHACHA20_POLY1305_SHA256",
-                "authAlg": "rsa_pss_rsae_sha256",
+                "version": "TLSv1.2",
+                "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
+                "authAlg": "rsa_pkcs1_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
             "errors": [
-                "HTTPError: Response code 503 (Service Unavailable)"
+                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
         {
@@ -7518,27 +7520,17 @@
                 "name": "Premier Health",
                 "website": "https://mychart.premierhealthpartners.org/mychart"
             },
-            "keys": [
-                {
-                    "x": "xYgHGr1syEDKxpBmLEYKvUwyLm4G8a6VGIYR0VAy5aE",
-                    "y": "RuJumjgCjQpm9eeBuYbnp9HBWhI7Hcza_yUBWTzkyfk",
-                    "kid": "wUYJ0KAnztzNRyPbado8p27SoMTi8eFCO_4e58RCjkM",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
-                "authAlg": "rsa_pkcs1_sha256",
+                "version": "TLSv1.3",
+                "cipher": "TLS_AES_256_GCM_SHA384",
+                "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
             "errors": [
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
+                "RequestError: Hostname/IP does not match certificate's altnames: Host: rx.premierhealthpartners.org. is not in the cert's altnames: DNS:*.02.eastus.c.azurewebsites.net, DNS:*.azure-mobile.net, DNS:*.azurewebsites.net, DNS:*.eastus-01.azurewebsites.net, DNS:*.eastus-02.azurewebsites.net, DNS:*.eastus-03.azurewebsites.net, DNS:*.eastus-04.azurewebsites.net, DNS:*.eastus-05.azurewebsites.net, DNS:*.eastus-06.azurewebsites.net, DNS:*.eastus.c.azurewebsites.net, DNS:*.global-01.azurewebsites.net, DNS:*.scm.02.eastus.c.azurewebsites.net, DNS:*.scm.azure-mobile.net, DNS:*.scm.azurewebsites.net, DNS:*.scm.eastus-01.azurewebsites.net, DNS:*.scm.eastus-02.azurewebsites.net, DNS:*.scm.eastus-03.azurewebsites.net, DNS:*.scm.eastus-04.azurewebsites.net, DNS:*.scm.eastus-05.azurewebsites.net, DNS:*.scm.eastus-06.azurewebsites.net, DNS:*.scm.eastus.c.azurewebsites.net, DNS:*.sso.02.eastus.c.azurewebsites.net, DNS:*.sso.azurewebsites.net, DNS:*.sso.eastus-01.azurewebsites.net, DNS:*.sso.eastus-02.azurewebsites.net, DNS:*.sso.eastus-03.azurewebsites.net, DNS:*.sso.eastus-04.azurewebsites.net, DNS:*.sso.eastus-05.azurewebsites.net, DNS:*.sso.eastus-06.azurewebsites.net, DNS:*.sso.eastus.c.azurewebsites.net"
             ]
         },
         {
@@ -8007,16 +7999,14 @@
                 }
             ],
             "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
+                "version": "TLSv1.3",
+                "cipher": "TLS_AES_256_GCM_SHA384",
                 "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": [
-                "TLS error: Unrecognized authentication algorithm: rsa_pss_rsae_sha256"
-            ]
+            "errors": []
         },
         {
             "issuer": {
@@ -8162,7 +8152,7 @@
             ],
             "tlsDetails": {
                 "version": "TLSv1.3",
-                "cipher": "TLS_AES_256_GCM_SHA384",
+                "cipher": "TLS_AES_128_GCM_SHA256",
                 "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
@@ -8257,14 +8247,14 @@
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
-                "authAlg": "rsa_pkcs1_sha256",
+                "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
             "errors": [
                 "RequestError: unable to get local issuer certificate",
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
+                "TLS error: Unrecognized authentication algorithm: rsa_pss_rsae_sha256"
             ]
         },
         {
@@ -9085,26 +9075,11 @@
                 "name": "Samaritan Health Services",
                 "website": "https://mychart.samhealth.org/MyChart"
             },
-            "keys": [
-                {
-                    "x": "4T-xGp0ES6dLtxLMMIMocZ9QtEpJx2gkIHATP0EDsbo",
-                    "y": "J917ueQlegALyc96N_W3fYrbPx9GBOoCXIO5tvK-xCE",
-                    "kid": "g3e0Mc14ryLe1pHUHkPwFMQRFRy5JeYXooUwECYo7kg",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
-            "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
+            "keys": [],
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -10175,7 +10150,7 @@
             },
             "crls": [],
             "errors": [
-                "HTTPError: Response code 500 (Internal Server Error)",
+                "RequestError: read ECONNRESET",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
@@ -11075,7 +11050,7 @@
             "keys": [],
             "crls": [],
             "errors": [
-                "RequestError: write EPROTO 130850202287040:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
+                "RequestError: write EPROTO 126542553148352:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
             ]
         },
         {
@@ -11375,7 +11350,17 @@
                 "name": "The Portland Clinic",
                 "website": "https://mychart.tpcllp.com/mychart"
             },
-            "keys": [],
+            "keys": [
+                {
+                    "x": "32ruNXDb-XeQnm5YpCuaMM4kj4h_j_xVMe9XyVdTMLw",
+                    "y": "4rU6UziLnhMBW-S08geUIIOPxj83_OIkouvy2JlrL6s",
+                    "kid": "5vKTYrz-IoaW6hEqbeZGD-UIdlTJ5WtXQ9TpdzBlTPw",
+                    "use": "sig",
+                    "kty": "EC",
+                    "alg": "ES256",
+                    "crv": "P-256"
+                }
+            ],
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-SHA384",
@@ -11385,7 +11370,6 @@
             },
             "crls": [],
             "errors": [
-                "TimeoutError: Timeout awaiting 'request' for 5000ms",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
@@ -11422,26 +11406,11 @@
                 "name": "Legacy Health",
                 "website": "https://myhealth.lhs.org/MyHealth"
             },
-            "keys": [
-                {
-                    "x": "oqx8Bp7CSdQYnNBRh72p-DUYu1Z-7AR9kCnx-5X9pkk",
-                    "y": "wYTO6zwy1ygLaYScak0Y8EkzN6BjW4HLbJhfbam7D4U",
-                    "kid": "Dvsk7w7EVG1eh8diJbqa-bOqOnZV_ySLH6Or99XH-cw",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
-            "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
+            "keys": [],
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -11636,6 +11605,13 @@
                 "website": "https://www.vacuid.pr.gov/"
             },
             "keys": [],
+            "tlsDetails": {
+                "version": "TLSv1.3",
+                "cipher": "TLS_AES_256_GCM_SHA384",
+                "authAlg": "rsa_pss_rsae_sha256",
+                "pubKeySize": "2048",
+                "compression": "NONE"
+            },
             "crls": [],
             "errors": [
                 "HTTPError: Response code 403 (Site Disabled)"
@@ -11695,16 +11671,14 @@
                 }
             ],
             "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES128-GCM-SHA256",
-                "authAlg": "rsa_pkcs1_sha256",
+                "version": "TLSv1.3",
+                "cipher": "TLS_AES_128_GCM_SHA256",
+                "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": [
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
-            ]
+            "errors": []
         },
         {
             "issuer": {
@@ -11723,17 +11697,7 @@
                 "name": "Parkland Health",
                 "website": "https://mychart.pmh.org/MyChart/"
             },
-            "keys": [
-                {
-                    "x": "sIBDr692jxOjhMVPMB2us3mmJtxoLPOJ2Xf6Ft0waKs",
-                    "y": "S2Bnlc08xJ0eZ6nvShazfO1F1hBGRF9WzI2uPFmF78w",
-                    "kid": "n2GS2CfMT1xmI7GTkSxkBkNSoXDYRjo2iXr5KReDF60",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
@@ -11743,6 +11707,7 @@
             },
             "crls": [],
             "errors": [
+                "RequestError: socket hang up",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
@@ -13218,44 +13183,7 @@
                 "name": "Government of New Brunswick",
                 "website": "https://myhealth.gnb.ca/en"
             },
-            "keys": [
-                {
-                    "kty": "EC",
-                    "kid": "B-13oSlY74FwGHFRZCJ3ND4cnvoejR8szT-GaZd6RgY",
-                    "use": "sig",
-                    "alg": "ES256",
-                    "crv": "P-256",
-                    "x": "k6dOuyy-84IA5Qm6qcqff8_3VGu0_MuC9OEEoZS84AA",
-                    "y": "ViApMHkhltp4gVwzSIJuEZiO6QFpVgpo01pzpbmdSZQ"
-                },
-                {
-                    "kty": "EC",
-                    "kid": "3ZNKtEt0VLgsXMF-qy9R1QIr3EG_dd0P77Qu9joIyYE",
-                    "use": "sig",
-                    "alg": "ES256",
-                    "crv": "P-256",
-                    "x": "YMEEl9W2e7R5bCAkDYywiBmN4o0tM5xRPVInRBZo-0c",
-                    "y": "vkFWNssvO1ZevjNl7K6W_WlmJ9hdnlVOUXF5oBO3a44"
-                },
-                {
-                    "kty": "EC",
-                    "kid": "7Nhk58MEZLnLhUBNJnr_hqEEL7rx0qiSAqu-zsUybgE",
-                    "use": "sig",
-                    "alg": "ES256",
-                    "crv": "P-256",
-                    "x": "VCbiy-mzYwXM-78Jl6hPCy5BEwwo0_DbTlrd-oNW92E",
-                    "y": "a_7rMG5msGQPcDNeUBnbHckvpnGhe07M-DW-i4k13nA"
-                },
-                {
-                    "kty": "EC",
-                    "kid": "cND44Dh8YLKE7jjsIVRUDybHKkZV9Pr-dWNHXwxI-m8",
-                    "use": "sig",
-                    "alg": "ES256",
-                    "crv": "P-256",
-                    "x": "86n1mUOYYXEHDVXwcIWAOgxRT5t_okQy3A3w2uQ4jLU",
-                    "y": "lV17_t9-DtMQYjPbkDXZbJhdFssROgKnbr6E5kKoyUk"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.3",
                 "cipher": "TLS_AES_256_GCM_SHA384",
@@ -13264,7 +13192,9 @@
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -14113,7 +14043,7 @@
             "keys": [],
             "crls": [],
             "errors": [
-                "RequestError: write EPROTO 130850202287040:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
+                "RequestError: write EPROTO 126542553148352:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
             ]
         },
         {
@@ -14536,16 +14466,9 @@
                 "website": "https://www.princeedwardisland.ca/en/information/health-and-wellness/covid-19-immunization-record"
             },
             "keys": [],
-            "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
             "crls": [],
             "errors": [
-                "HTTPError: Response code 503 (Service Unavailable)"
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
             ]
         },
         {
@@ -14574,17 +14497,7 @@
                 "name": "Summit Health",
                 "website": "https://mychart.bmctotalcare.com/mychart/"
             },
-            "keys": [
-                {
-                    "x": "fejvo_gUVg_Siajp3ycYcp6E_pAgc0D3pX-1PfL6QKs",
-                    "y": "jUka2oVJTpCfRr4egTz-BICUgN8F-3BzeUBb2-j_ay8",
-                    "kid": "t8qXEf0fKebVbXI8AwjqHRiDwF8FtatVyPA9wstzhqs",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
@@ -14594,6 +14507,7 @@
             },
             "crls": [],
             "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
@@ -14683,17 +14597,7 @@
                 "name": "John Muir Health",
                 "website": "https://idp.johnmuirhealth.com/as/authorization.oauth2?client_id=jmh-sso&response_type=code&scope=openid&redirect_uri=https://www.johnmuirhealth.com/mychartprdsso"
             },
-            "keys": [
-                {
-                    "x": "IDu7pci8Wr3qc8vIoo5ovM2Lvwd4ui_WLOVffHUYWNA",
-                    "y": "UVEBvFE7F8CvwjcD8Zt2STGQAjDKBRp1Zu-vs2NfclQ",
-                    "kid": "xOCk6XINgNsZO94QsqBCnTve96kHIfC_l2fIA4bksqc",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
@@ -14703,6 +14607,7 @@
             },
             "crls": [],
             "errors": [
+                "RequestError: unable to get local issuer certificate",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
             ]
         },
@@ -15486,8 +15391,8 @@
             "tlsDetails": {
                 "version": "TLSv1.3",
                 "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "ecdsa_secp256r1_sha256",
-                "pubKeySize": "256",
+                "authAlg": "ecdsa_secp384r1_sha384",
+                "pubKeySize": "384",
                 "compression": "NONE"
             },
             "crls": [],
@@ -15502,17 +15407,9 @@
                 "website": "https://www.commonspirit.org/"
             },
             "keys": [],
-            "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES256-SHA384",
-                "authAlg": "rsa_pkcs1_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
             "crls": [],
             "errors": [
-                "RequestError: unable to get local issuer certificate",
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
             ]
         },
         {
@@ -15521,27 +15418,10 @@
                 "name": "CommonSpirit Health",
                 "website": "https://www.commonspirit.org/"
             },
-            "keys": [
-                {
-                    "x": "e-hkJAOeQay7MxWJIWA3xigNBLc9fbPX6mKcKsFGxK8",
-                    "y": "LpJscmGE_jOnfs9gLR_O0AwTyRDSfJypbbjU1GCJmCs",
-                    "kid": "wiq4O75EhQcxyeUL4uGCrG_foq6rqZN13HRD-RnF4RU",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
-            "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES256-SHA384",
-                "authAlg": "rsa_pkcs1_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
+            "keys": [],
             "crls": [],
             "errors": [
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
             ]
         },
         {
@@ -15550,17 +15430,7 @@
                 "name": "CommonSpirit Health",
                 "website": "https://www.commonspirit.org/"
             },
-            "keys": [
-                {
-                    "x": "90p0Qai0WS_CWyxIcrNkXbyykSsnZ14iDq4shORb-Ag",
-                    "y": "TqqXmTDW916J73T24qXH4uqy1z2-7kyeBZuAvjX9VYs",
-                    "kid": "S1Jwo6u3CruACCe8P-l-97WhmNC3TGgp3LKvq4ry5vo",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.3",
                 "cipher": "TLS_AES_256_GCM_SHA384",
@@ -15569,7 +15439,9 @@
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -17252,26 +17124,11 @@
                 "name": "Akron Children's Hospital",
                 "website": "https://www.akronchildrens.org/pages/MyChart.html"
             },
-            "keys": [
-                {
-                    "x": "bjbnA_QTWR6qCQu-m5CDKgBqu98NlDZcQ5Kyph2qgkY",
-                    "y": "yeAM-TYxH2JmkfVehTU1Cw3tTB3Jw_-ZaKofmOir9fY",
-                    "kid": "1j8HNfXiWLFT8qTSld_2uvCgYjyAdxjhig4XzBkRvRA",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
-            "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_AES_256_GCM_SHA384",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
+            "keys": [],
             "crls": [],
-            "errors": []
+            "errors": [
+                "TimeoutError: Timeout awaiting 'request' for 5000ms"
+            ]
         },
         {
             "issuer": {
@@ -18370,16 +18227,14 @@
                 }
             ],
             "tlsDetails": {
-                "version": "TLSv1.2",
-                "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
-                "authAlg": "rsa_pkcs1_sha256",
+                "version": "TLSv1.3",
+                "cipher": "TLS_AES_256_GCM_SHA384",
+                "authAlg": "rsa_pss_rsae_sha256",
                 "pubKeySize": "2048",
                 "compression": "NONE"
             },
             "crls": [],
-            "errors": [
-                "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha256"
-            ]
+            "errors": []
         },
         {
             "issuer": {
@@ -18455,17 +18310,7 @@
                 "name": "Valley Health Systems, Inc FQHC",
                 "website": "https://mychart.valleyhealth.org/PRD/Authentication/Login?"
             },
-            "keys": [
-                {
-                    "x": "7oRz_fSNEqKJU8slUyBz02GHBK8QoOfpMdmQ2U6n7uU",
-                    "y": "mm3P21jpp8hLra8BaYzA8-MME7GP1fmxwb0tkDGQiwk",
-                    "kid": "lmaSyjUOrvO41TN3tUXZRuGv6zlbgnqiWHD53lxgPcs",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
+            "keys": [],
             "tlsDetails": {
                 "version": "TLSv1.2",
                 "cipher": "ECDHE-RSA-AES256-GCM-SHA384",
@@ -18475,6 +18320,7 @@
             },
             "crls": [],
             "errors": [
+                "HTTPError: Response code 503 (Service Unavailable)",
                 "TLS error: Unrecognized authentication algorithm: rsa_pkcs1_sha512"
             ]
         },
@@ -18590,26 +18436,11 @@
                 "name": "Atrium Health Wake Forest Baptist",
                 "website": "https://www.mywakehealth.org/mychart/Authentication/Login?"
             },
-            "keys": [
-                {
-                    "x": "zfvgqQhRCjZxl7zxx7DgMyZ1B-zehCDsnfFEn-rub8I",
-                    "y": "JpdeCQRsDkyXyOUNUFoGhzoArhUsLI9LfV8a51aHyis",
-                    "kid": "WL1tYZCG8qwq2tS5U4UTOCBCGABLHfNMAO_NdjUJh3k",
-                    "use": "sig",
-                    "kty": "EC",
-                    "alg": "ES256",
-                    "crv": "P-256"
-                }
-            ],
-            "tlsDetails": {
-                "version": "TLSv1.3",
-                "cipher": "TLS_CHACHA20_POLY1305_SHA256",
-                "authAlg": "rsa_pss_rsae_sha256",
-                "pubKeySize": "2048",
-                "compression": "NONE"
-            },
+            "keys": [],
             "crls": [],
-            "errors": []
+            "errors": [
+                "RequestError: read ECONNRESET"
+            ]
         },
         {
             "issuer": {
@@ -18705,7 +18536,7 @@
             "keys": [],
             "crls": [],
             "errors": [
-                "RequestError: write EPROTO 130850202287040:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
+                "RequestError: write EPROTO 126542553148352:error:14094458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1563:SSL alert number 112\n"
             ]
         },
         {
